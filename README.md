@@ -14,8 +14,8 @@ Bluetooth audio user experience when using BlueALSA. See
 information on BlueALSA.
 
 > [!Important]
-> This version supports only BlueALSA latest development sources, it is not
-> compatible with BlueALSA 4.3.1 or earlier
+> This version supports only BlueALSA release 5.0.0 and later, it is not
+> compatible with BlueALSA 4.3.1 or earlier. 
 
 ## bluealsa-autoconfig
 
