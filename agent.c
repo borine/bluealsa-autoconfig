@@ -370,7 +370,7 @@ static void bluealsa_agent_pcm_updated(const char *path, const char *service, st
 	(void) data;
 	envvars_t envvars;
 	size_t n;
-	char changes[64] = {0};
+	char changes[128] = {0};
 	struct bluealsa_pcm_data *pcm_data;
 
 	if ((props->mask & ~(BLUEALSA_PCM_PROPERTY_CHANGED_VOLUME)) == 0)

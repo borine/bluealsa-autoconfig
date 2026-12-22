@@ -15,7 +15,7 @@ information on BlueALSA.
 
 > [!Important]
 > This version supports only BlueALSA release 5.0.0 and later, it is not
-> compatible with BlueALSA 4.3.1 or earlier. 
+> compatible with BlueALSA 4.3.1 or earlier.
 
 ## bluealsa-autoconfig
 
